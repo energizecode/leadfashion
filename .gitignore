@@ -1,0 +1,58 @@
+# Environment Configuration Files
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# OS Files
+*.log
+.DS_Store
+desktop.ini
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Temporary Files
+tmp/
+temp/
+cache/
+*.tmp
+
+# Session Files
+sessions/
+
+# User Uploads (but keep directory structure)
+uploads/headshots/*
+uploads/fullbody/*
+uploads/sidepose/*
+!uploads/headshots/.gitkeep
+!uploads/fullbody/.gitkeep
+!uploads/sidepose/.gitkeep
+
+# Database backups
+*.sql
+!database.sql
+*.db
+*.sqlite
+
+# Build Files
+dist/
+build/
+
+# Testing
+.phpunit.result.cache
+coverage/
