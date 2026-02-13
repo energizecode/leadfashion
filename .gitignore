@@ -49,6 +49,9 @@ uploads/sidepose/*
 *.db
 *.sqlite
 
+# Markdown files
+*.md
+
 # Build Files
 dist/
 build/
